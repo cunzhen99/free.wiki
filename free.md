@@ -12,7 +12,4 @@
 
 ## 翻墙软件：
 ## 自由门电脑版：https://git.io/fgp 
-## 自由门安卓版：https://git.io/fgma 
-
-
-
+## 自由门安卓版：https://git.io/fgma
