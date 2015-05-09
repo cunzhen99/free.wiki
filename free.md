@@ -4,8 +4,7 @@
 ###本页短网址: http://is.gd/zhen99 或 http://is.gd/free99
 
 ### 一键翻墙+翻墙软件：
-###网址1: https://d3gxuywhg1mu34.cloudfront.net
-###网址2: https://dw6we1jggaq7b.cloudfront.net
+###<a href="https://d3gxuywhg1mu34.cloudfront.net" target="_blank">网址1</a>  <a href="https://dw6we1jggaq7b.cloudfront.net" target="_blank">网址2</a>
 
 ***
 
