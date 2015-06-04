@@ -12,7 +12,7 @@
 
 #  &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://dwvob1mylz161.cloudfront.net/freetz.php?id=1" target="_blank">翻墙网址1</a>
 
-#  &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://dwvob1mylz161.cloudfront.net/freetz.php?id=1" target="_blank">翻墙网址2</a>
+#  &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://dwvob1mylz161.cloudfront.net/freetz.php?id=2" target="_blank">翻墙网址2</a>
 
 ***
 
