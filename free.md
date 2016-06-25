@@ -1,6 +1,6 @@
 # 自由上网简易方法
 # 电脑、手机一键翻墙
-（2016/06/24 更新，网址有效）
+（2016/06/25 更新，网址有效）
 
 #####（微信如打不开，请转到浏览器中打开）
 
@@ -10,11 +10,11 @@
 
 
 ***
-# <a href="https://s3.tiandk.net/624" target="_blank">动态网1</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fqw-1.nctlv.org" target="_blank">翻墙网1</a>
+# <a href="https://s3.tiandk.net/625/1" target="_blank">动态网1</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fq-1.mnst.tw/fqsj.php/625" target="_blank">翻墙网1</a>
 
-# <a href="http://d1fzbmg7azaney.cloudfront.net" target="_blank">动态网2</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fqw-2.mnst.tw" target="_blank">翻墙网2</a>
+# <a href="https://dkg2n9fcfwqo6.cloudfront.net/dtsj1.php" target="_blank">动态网2</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fq-2.6od.org/fqsj.php/625" target="_blank">翻墙网2</a>
 
-## <a href="http://fqw-3.6od.org/urldt.php/624" target="_blank">>>动态网随机网址...</a>
+## <a href="http://fq-3.nctlv.org/fqsj.php?urlt=urldt.php" target="_blank">>>动态网随机网址...</a>
 
 ***
 
