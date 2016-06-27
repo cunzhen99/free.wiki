@@ -1,6 +1,6 @@
 # 自由上网简易方法
 # 电脑、手机一键翻墙
-（2016/06/25 更新，网址有效）
+（2016/06/27 更新，网址有效）
 
 #####（微信如打不开，请转到浏览器中打开）
 
@@ -10,11 +10,11 @@
 
 
 ***
-# <a href="https://s3.tiandk.net/625/1" target="_blank">动态网1</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fq-01.mnst.tw/fqsj.php/625" target="_blank">翻墙网1</a>
+# <a href="https://s4.tiandk.net/627/1" target="_blank">动态网1</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://fq1.fq99.org" target="_blank">翻墙网1</a>
 
-# <a href="http://fq-05.919.tw/dtsj1.php" target="_blank">动态网2</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fq-2.6od.org/fqsj.php/625" target="_blank">翻墙网2</a>
+# <a href="https://fq3.fq99.org/dtsj1.php" target="_blank">动态网2</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://fq2.fq99.org" target="_blank">翻墙网2</a>
 
-## <a href="http://fq-03.nctlv.org/fqsj.php?urlt=urldt.php" target="_blank">>>动态网随机网址...</a>
+## <a href="https://fq3.fq99.org/urldt.php" target="_blank">>>动态网随机网址...</a>
 
 ***
 
@@ -28,4 +28,4 @@
 
 ***
 
-<p><img src="http://fq-05.919.tw/pic/yjfq-20160613ok.png"></p> 
+<p><img src="http://fq-04.mabil.org/pic/yjfq-20160613ok.png"></p> 
